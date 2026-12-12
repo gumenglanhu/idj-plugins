@@ -4,7 +4,7 @@
   "name": "汤头条",
   "version": "1.0.10",
   "author": {
-    "name": "@yydsys"
+    "name": ""
   },
   "description": "汤头条：成人视频站，主播/女优分类 144 个，关键词搜索与翻页；详情页直取 HLS 播放地址（AES-128，播放器自取密钥）。",
   "type": "video",

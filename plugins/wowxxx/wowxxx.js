@@ -9,7 +9,7 @@
 //         播放时把这几档全部交给播放器（选中的排第一），播放页「画质」里能直接切。
 //         不再对源做 HEAD 探测——探测失败会静默降级到 720P，正是上一版「选了 2160 播 720」的原因。
 
-const PROMO = '【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】';
+const PROMO = '';
 const SITE = 'https://www.wowxxx.to';
 const LANG = '/zh';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';

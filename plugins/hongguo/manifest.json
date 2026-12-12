@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "com.idj.bundled.hongguo",
-  "name": "多多红果",
+  "name": "红果",
   "version": "1.1.27",
   "author": {
     "name": "i短剧"
   },
-  "description": "多多红果 · 榜单 / 真人剧 / 漫剧 / AI剧 / 搜索 / 多画质播放（含 CENC 解密密钥解析）",
+  "description": "红果 · 榜单 / 真人剧 / 漫剧 / AI剧 / 搜索 / 多画质播放（含 CENC 解密密钥解析）",
   "type": "shortdrama",
   "adult": false,
   "language": [
