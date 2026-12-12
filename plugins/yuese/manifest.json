@@ -1,0 +1,55 @@
+{
+  "adult": true,
+  "author": {
+    "name": "xduo",
+    "url": "https://xduo.bbroot.com"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "月色视频：17 万+部成人视频；最新 + 79 个分类 + 热门标签；AES 加密接口，直链 HLS 播放。",
+  "entry": "yuese.js",
+  "id": "com.idj.bundled.yuese",
+  "integrity": {
+    "files": {
+      "yuese.js": "sha256-Q0VjgbLCJ03RtGeCH31FvLNjwJGhwb/yGdhmZFeGadQ="
+    }
+  },
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6.41",
+  "name": "月色视频",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "ys.cttxgx2k.icu",
+      "ys.7gnt486w.icu",
+      "ys.ntheah3c.icu",
+      "yuese01.cc",
+      "english.usa-playstation.com",
+      "static.you-hu.com",
+      "cdn.fdhxwp.com",
+      "yuese-cover.duoapps.workers.dev",
+      "*.duoapps.workers.dev"
+    ],
+    "login": false,
+    "media": [
+      "ys.cttxgx2k.icu",
+      "ys.7gnt486w.icu",
+      "english.usa-playstation.com",
+      "static.you-hu.com",
+      "cdn.fdhxwp.com",
+      "yuese-cover.duoapps.workers.dev",
+      "*.duoapps.workers.dev"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "version": "1.0.2"
+}

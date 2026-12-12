@@ -1,0 +1,49 @@
+{
+  "adult": true,
+  "author": {
+    "name": "xduo",
+    "url": "https://xduo.bbroot.com"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "51吃瓜：今日吃瓜爆料、黑料内幕图文与视频；站点分类、搜索、图文详情与站内视频播放。",
+  "entry": "chigua51.js",
+  "id": "com.idj.bundled.chigua51",
+  "integrity": {
+    "files": {
+      "chigua51.js": "sha256-U7uj9OmRkELo6r1yi+ZQTbRlOUo97UEsFIxPxlpqdKg="
+    }
+  },
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "51吃瓜",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "become.otggvxozj.cc",
+      "artist.otggvxozj.cc",
+      "believe.otggvxozj.cc",
+      "d2bklv1j32lvpc.cloudfront.net",
+      "pic.ksfwni.cn",
+      "hls.ksfwni.cn"
+    ],
+    "login": false,
+    "media": [
+      "pic.ksfwni.cn",
+      "hls.ksfwni.cn",
+      "ts.zhixunkeji.xyz",
+      "*.zhixunkeji.xyz"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "version": "1.0.7"
+}

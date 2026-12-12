@@ -1,6 +1,6 @@
 {
   "name": "我的插件订阅",
-  "count": 137,
+  "count": 206,
   "plugins": [
     {
       "id": "com.idj.bundled.hongguo",
@@ -11,17 +11,10 @@
     },
     {
       "id": "com.iduanju.huangguo",
-      "name": "黄果短剧",
       "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/huangguo/manifest.json",
-      "type": "shortdrama",
-      "adult": true,
-      "version": "1.1.17",
-      "description": "黄果 AI 短剧：AI 站 + 视频站 + App 源三路子源，含成人内容，请确认已满 18 岁",
-      "integrity": {
-        "files": {
-          "huangguo.js": "sha256-qLrriM0fsl6xoL+cgwFxo+dEVVZiZc6Zapi5fIMk/DE="
-        }
-      }
+      "name": "黄果短剧",
+      "version": "1.1.23",
+      "description": "黄果 AI 短剧：AI 站 + 视频站 + App 源三路子源，含成人内容，请确认已满 18 岁"
     },
     {
       "id": "com.idj.bundled.57duanju",
@@ -34,11 +27,9 @@
     },
     {
       "id": "com.idj.bundled.91duanju",
-      "name": "91短剧",
       "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/91duanju/manifest.json",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.25",
+      "name": "91短剧",
+      "version": "1.0.30",
       "description": "91短剧：详情 /{分类}/{数字ID}-{拼音slug}/，集数 详情URL+{集数}/；主站不通自动切官方镜像（222.nrmrpjvcz.cc 等）。"
     },
     {
@@ -52,11 +43,9 @@
     },
     {
       "id": "com.idj.bundled.51duanju",
-      "name": "51短剧",
       "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/51duanju/manifest.json",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.23",
+      "name": "51短剧",
+      "version": "1.0.24",
       "description": "51短剧：入口 51dj20.com 跳转线路 aa/ab/ac.dtfjefgfr.cc；详情 /video/{id}/，第2集起 /video/{id}/ep-{n}/。"
     },
     {
@@ -138,12 +127,10 @@
     },
     {
       "id": "com.idj.bundled.huangguaduanju",
-      "name": "黄瓜短剧",
       "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/huangguaduanju/manifest.json",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.17",
-      "description": "黄瓜短剧：黄果平台 AI 短剧；接口 POST /api/v1/home、/api/v1/channels/{频道}?page={n}、/api/v1/search、/api/v1/dramas/{slug}、/api/v1/dramas/{slug}/episodes/{n}（AES-128-CBC 加密请求/响应，MD5(SHA256) 签名）；播放取 media.source_url 的 m3u8（hls.ohjzmm.cn，分片/key 在 tx.doudou520.online、ts.zhixunkeji.xyz、mts.hhjd.mobi 三家轮换，无 Referer 门禁，带 auth_key 时间戳；streams 带播放页 Referer，照 51 同款做法）。"
+      "name": "黄瓜短剧",
+      "version": "1.0.18",
+      "description": "黄瓜短剧：只走官方主站 hgdju.com 现行 JSON API（/api/home、/api/videos、/api/videos/{id}、/api/search、/api/videos/{id}/play?ep={n}），不再走加密 API，不再用 zaka 重托管；封面走站内 share/cover 明文图；播放取 hls.ohjzmm.cn 的 m3u8（分片/key 在 tx.doudou520.online、ts.zhixunkeji.xyz、mts.hhjd.mobi 轮换，带 auth_key 时间戳；streams 带播放页 Referer）。\n\nv1.0.7：按 Eric 思路重写——官方主站直连，删加密 API 与 zaka 封面托管；分类改为本站现行三条线（黄瓜原创/短剧/漫剧）+推荐/最新；旧 slug id 不再可用，新 id 全是数字。"
     },
     {
       "id": "com.idj.ext.chaoduan",
@@ -384,12 +371,10 @@
     },
     {
       "id": "com.idj.ext.ai2048",
-      "name": "2048AI",
       "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/ai2048/manifest.json",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.13",
-      "description": "2048AI（2048ai4.com）：麻豆传媒系站点，AV中文字幕、国产自拍、无码流出、探花大神、91大神、麻豆原创AI、黑料吃瓜等全部分区，关键词搜索、翻页都支持。\n\n取流走站点自己的 HLS 代理，AES-128 加密清单，分片都是完整带签名的地址，播放器直接放，不中转不卡。"
+      "name": "2048AI",
+      "version": "1.0.15",
+      "description": "2048AI（2048ai4.com）：麻豆传媒系站点，AV中文字幕、国产自拍、无码流出、探花大神、91大神、麻豆原创AI、黑料吃瓜等全部分区，关键词搜索、翻页都支持。\n\n取流走站点自己的 HLS 代理，AES-128 加密清单，分片都是完整带签名的地址，播放器直接放，不中转不卡。\n\n1.0.14：新增“AI短剧”分类（站内成人短剧，1736 部），放分类最前面。\n\n1.0.15：按剧名合并。站方接口没有“剧”的概念，每集都是独立视频记录，列表里一部剧占好几张卡；现列表按剧名分组一部剧一张卡，详情页站内搜索拉全部集数当选集。另修 play() 按契约先读 episodeId。"
     },
     {
       "id": "com.idj.ext.aida3",
@@ -597,12 +582,10 @@
     },
     {
       "id": "com.idj.bundled.tangxin",
-      "name": "糖心Vlog",
       "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/tangxin/manifest.json",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.11",
-      "description": "糖心Vlog：成人影片库（1730 部）；列表/分类/搜索走站内搜索索引 /search-index.json（最新在前，标签过滤、客户端分页 24 条/页）；详情 /videos/{16位hex}/，播放取 <video data-src> 的 t.5gcdn.xyz m3u8（AES-128 HLS，带视频页 Referer；封面 hash 与 m3u8 hash 相同可回落拼出）。"
+      "name": "糖心Vlog",
+      "version": "1.0.12",
+      "description": "糖心Vlog：成人影片库（1749 部、91 位博主）；列表/分类/搜索走站内搜索索引 /search-index.json（最新在前，标签过滤、客户端分页 24 条/页）；新增「博主」分类（按片数排 91 位博主卡，点进看该博主全部视频）；详情 /videos/{16位hex}/，播放取 <video data-src> 的 t.5gcdn.xyz m3u8（AES-128 HLS，带视频页 Referer；封面 hash 与 m3u8 hash 相同可回落拼出）。"
     },
     {
       "id": "com.idj.bundled.douyinship",
@@ -615,12 +598,10 @@
     },
     {
       "id": "com.idj.bundled.bulun",
-      "name": "海角乱伦",
       "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/bulun/manifest.json",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.15",
-      "description": "海角乱伦：MacCMS 成人影片库；首页 /vod/ 60 条（分页重叠，home 只取第 1 页）；分类 /vodtype/{id}/ 20 条/页；详情 /voddetail/{id}/ 单集；播放页 var player_data 的 m3u8，插件取清单绝对化后托管到固定 host 再交给播放器（流 host 高速轮换，白名单追不上）。搜索 /vodsearch/-------------.html?wd=。"
+      "name": "海角乱伦",
+      "version": "1.0.17",
+      "description": "海角乱伦：MacCMS 成人影片库；首页 /vod/ 60 条（分页重叠，home 只取第 1 页）；分类 /vodtype/{id}/ 20 条/页；详情 /voddetail/{id}/ 单集；播放页 var player_data 的 m3u8，play() 直接返回 CF 清单代理地址（Worker 在服务端取 master→变体→绝对化，手机不再做慢请求，流 host 轮换也不怕）。搜索 /vodsearch/-------------.html?wd=。"
     },
     {
       "id": "com.idj.bundled.qiyoushe",
@@ -773,12 +754,10 @@
     },
     {
       "id": "com.idj.bundled.hohoj",
-      "name": "HoHo",
       "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/hohoj/manifest.json",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.12",
-      "description": "HoHoJ 好好J：免费日本 AV，无码、有码、中文字幕、欧美四个分类，关键词搜索 + 翻页；详情页经 embed 页解析播放地址（HLS）。"
+      "name": "HoHo",
+      "version": "1.0.14",
+      "description": "HoHo：免費日本 AV， 無碼 / 有碼 / 中文字幕 / 歐美 4 個分類，關鍵詞搜索與翻頁；詳情頁解析播放器地址（HLS）。"
     },
     {
       "id": "com.idj.bundled.tangtoutiao",
@@ -1333,7 +1312,7 @@
       "id": "com.idj.bundled.footballlive",
       "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/footballlive/manifest.json",
       "name": "足球直播",
-      "version": "1.0.13",
+      "version": "1.0.14",
       "description": "转自Eric仓库，源码未动；仅修四处（88 开球时间适配；列表/详情封面取主队队徽；列表/详情显示比赛开始与预计结束时间；列表过滤过期直播场）"
     },
     {
@@ -1389,6 +1368,489 @@
       "name": "XChina",
       "version": "1.0.0",
       "description": "XChina（xchina.co）：华语AV / 模特私拍 / 素人自拍 / 其他视频四大系列，与 AVPlay 内结构一致。站点 HTML 直连解析、免登录，支持分类 / 搜索 / 详情 / 播放。注意：该站有 Cloudflare 防护，个别网络会被 403 拦截，需换网络或节点。含成人内容，请确认已满 18 岁。\n标签：华语AV、模特私拍、素人自拍、其他视频"
+    },
+    {
+      "id": "com.idj.ext.hqporner",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/hqporner/manifest.json",
+      "name": "HQPorner",
+      "version": "1.0.4",
+      "description": "HQPorner 欧美高清全站。最新、本周/本月热门、4K/1080p/60fps、亚洲、素人等分类；关键词搜索；取流解析内嵌播放器，多码率 MP4。"
+    },
+    {
+      "id": "com.idj.bundled.jm18comic",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/jm18comic/manifest.json",
+      "name": "18comic 禁漫",
+      "version": "1.0.1",
+      "description": "18comic（禁漫天堂）中文成人漫画。自动轮换镜像（发布页 jmcomicgo.org），Cloudflare 在本插件独立的隐藏网页里验证，图片分段由 App 原生还原。"
+    },
+    {
+      "id": "com.idj.bundled.komikindo",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/komikindo/manifest.json",
+      "name": "Komikindo",
+      "version": "1.0.0",
+      "description": "Komikindo（印尼语）成人漫画 / 同人 / 韩漫。图片需要 Referer，插件已处理。"
+    },
+    {
+      "id": "com.idj.bundled.manga18fx",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/manga18fx/manifest.json",
+      "name": "Manga18fx",
+      "version": "1.0.0",
+      "description": "Manga18fx 英文成人韩漫（Manhwa）。不需要登录。"
+    },
+    {
+      "id": "com.idj.ext.licefor",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/licefor/manifest.json",
+      "name": "AI深夜短剧",
+      "version": "1.0.6",
+      "description": "AI深夜短剧（licefor.aisydj.cc）。AI成人短剧、AI成人漫剧两个主分类，首页轮播与最新上架，关键词搜索、详情选集齐全。播放直取站点原片源，没有会员墙、没有付费解锁。1.0.2 修掉播放信息无效的问题：从详情页直接点播放也能正常起播，播放清单统一整理后再交给播放器。"
+    },
+    {
+      "id": "com.idj.ext.evojav",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/evojav/manifest.json",
+      "name": "Evojav",
+      "version": "1.0.11",
+      "description": "Evojav（evojav.pro）：日系 AV 站，人気 / 有修正 / 無修正 / 素人動画 / 中国語字幕 / モザイク破壊 / 英語字幕 七个分区，关键词搜索、翻页都支持。列表和详情直接读页面，取流是解站点自己的加密线路参数、拿到带签名的 m3u8 直连播放，不中转。\n\n每部片子有多条线路（EVS / VAS / ST / VOE / LUC），默认自动挑最稳的一条；某条卡住就退回详情页，插件会自动换下一条。"
+    },
+    {
+      "id": "com.idj.bundled.youporn",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/youporn/manifest.json",
+      "name": "YouPorn",
+      "version": "1.0.0",
+      "description": "YouPorn · HLS + MP4 多画质（需代理）"
+    },
+    {
+      "id": "com.idj.bundled.xvideos",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/xvideos-bundled/manifest.json",
+      "name": "XVideos",
+      "version": "1.0.0",
+      "description": "XVideos · HLS 自适应 + MP4（需代理）"
+    },
+    {
+      "id": "com.idj.bundled.xnxx",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/xnxx-bundled/manifest.json",
+      "name": "XNXX",
+      "version": "1.0.0",
+      "description": "XNXX · HLS 自适应 + MP4（需代理）"
+    },
+    {
+      "id": "com.idj.bundled.redtube",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/redtube/manifest.json",
+      "name": "RedTube",
+      "version": "1.0.0",
+      "description": "RedTube · HLS + MP4 多画质（需代理）"
+    },
+    {
+      "id": "com.idj.bundled.pornhub",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/pornhub-bundled/manifest.json",
+      "name": "Pornhub",
+      "version": "1.0.0",
+      "description": "Pornhub · HLS 1080P/720P/480P（需代理）"
+    },
+    {
+      "id": "com.idj.bundled.missav",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/missav-bundled/manifest.json",
+      "name": "MissAV",
+      "version": "1.0.1",
+      "description": "MissAV · HLS 1080P/720P/480P（5 镜像自动探测，c.surrit.com 直连播放）"
+    },
+    {
+      "id": "com.idj.bundled.jable",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/jable-bundled/manifest.json",
+      "name": "Jable",
+      "version": "1.0.0",
+      "description": "Jable.TV · HLS 直连（镜像 jable.tv / fs1.app）"
+    },
+    {
+      "id": "com.idj.bundled.hqporner",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/hqporner-bundled/manifest.json",
+      "name": "HQPorner",
+      "version": "1.0.0",
+      "description": "HQPorner · MP4 多画质（mydaddy.cc 嵌入页，需代理）"
+    },
+    {
+      "id": "com.idj.bundled.eporner",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/eporner-bundled/manifest.json",
+      "name": "Eporner",
+      "version": "1.0.0",
+      "description": "Eporner · 官方公开 API · HLS + MP4 多画质"
+    },
+    {
+      "id": "com.iduanju.hongguo",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/hongguo-iduanju/manifest.json",
+      "name": "红果短剧",
+      "version": "2.0.20",
+      "description": "红果免费短剧完整版：全维度榜单与筛选、搜索与联想、剧星榜与演员主页、多季切换、官方弹幕、扫码登录与云端同步"
+    },
+    {
+      "id": "com.iduanju.hp.fyptt",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/fyptt/manifest.json",
+      "name": "Fyptt",
+      "version": "1.0.0",
+      "description": "竖屏短视频，支持连续播放和搜索 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.shorties",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/shorties/manifest.json",
+      "name": "Pornhub Shorties",
+      "version": "1.0.0",
+      "description": "竖屏短视频推荐，上下滑动连续播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.redgifs",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/redgifs/manifest.json",
+      "name": "RedGifs",
+      "version": "1.0.0",
+      "description": "短视频热门、搜索与 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.swag-shortvideo",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/swag-shortvideo/manifest.json",
+      "name": "SWAG 短视频",
+      "version": "1.0.0",
+      "description": "台湾与日本成人短视频，支持原生播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.tikporn",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/tikporn/manifest.json",
+      "name": "Tik.porn",
+      "version": "1.0.0",
+      "description": "竖屏短视频推荐，支持连续播放和搜索 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.av123",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/av123/manifest.json",
+      "name": "123AV",
+      "version": "1.0.0",
+      "description": "JAV 视频，支持推荐、热门、搜索与 HLS 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.cam4",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/cam4/manifest.json",
+      "name": "CAM4",
+      "version": "1.0.0",
+      "description": "公开直播间 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.camwhoresbay-recording",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/camwhoresbay-recording/manifest.json",
+      "name": "CamwhoresBay 亚洲录播",
+      "version": "1.0.0",
+      "description": "韩国、日本与中国主播录播，支持搜索和 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.eroasmr",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/eroasmr/manifest.json",
+      "name": "EroASMR",
+      "version": "1.0.0",
+      "description": "真人 ASMR 视频，支持浏览和搜索 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.hanime",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/hanime/manifest.json",
+      "name": "Hanime.tv",
+      "version": "1.0.0",
+      "description": "里番目录、排行与搜索；支持应用内多清晰度播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.hentaihaven",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/hentaihaven/manifest.json",
+      "name": "HentaiHaven",
+      "version": "1.0.0",
+      "description": "里番目录、搜索与 HLS 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.iwara",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/iwara/manifest.json",
+      "name": "Iwara",
+      "version": "1.0.0",
+      "description": "动画与创作视频，支持搜索、分级与多清晰度播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.koreanbj-recording",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/koreanbj-recording/manifest.json",
+      "name": "KoreanBJ.club 录播",
+      "version": "1.0.0",
+      "description": "韩国主播录播，支持热门、分页、搜索与原生播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.popkontv-recording",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/popkontv-recording/manifest.json",
+      "name": "PopkonTV 录播",
+      "version": "1.0.0",
+      "description": "韩国主播录播，支持推荐、分页与 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.rule34video",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/rule34video/manifest.json",
+      "name": "Rule34Video",
+      "version": "1.0.0",
+      "description": "同人动画与游戏角色短片，支持评分榜、搜索和多清晰度 MP4 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.soop",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/soop/manifest.json",
+      "name": "SOOP",
+      "version": "1.0.0",
+      "description": "韩国性感舞蹈与比基尼直播，按原站标签筛选 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.soop-recording",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/soop-recording/manifest.json",
+      "name": "SOOP 录播",
+      "version": "1.0.0",
+      "description": "SOOP 录播（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.spankbang",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/spankbang/manifest.json",
+      "name": "SpankBang",
+      "version": "1.0.0",
+      "description": "综合成人视频，支持推荐、搜索与多清晰度MP4；站点验证在后台处理 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.supjav",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/supjav-hp/manifest.json",
+      "name": "SupJav",
+      "version": "1.0.0",
+      "description": "JAV 视频，支持热门、搜索与多线路播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.thumbzilla",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/thumbzilla/manifest.json",
+      "name": "Thumbzilla",
+      "version": "1.0.0",
+      "description": "成人视频，支持热门、搜索和多清晰度 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.tubesafari",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/tubesafari/manifest.json",
+      "name": "TubeSafari",
+      "version": "1.0.0",
+      "description": "综合成人视频搜索，常见来源优先原生播放，其他来源使用网页播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.xlovecam",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/xlovecam/manifest.json",
+      "name": "XloveCam",
+      "version": "1.0.0",
+      "description": "公开直播间 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.ixxx",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/ixxx/manifest.json",
+      "name": "iXXX",
+      "version": "1.0.0",
+      "description": "综合成人视频搜索，常见来源优先原生播放，其他来源使用网页播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.xhamster",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/xhamster/manifest.json",
+      "name": "xHamster",
+      "version": "1.0.0",
+      "description": "综合成人视频，支持推荐、搜索和多清晰度播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.comic.mangadex",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/mangadex/manifest.json",
+      "name": "MangaDex",
+      "version": "1.0.1",
+      "description": "MangaDex 官方公开 API · 仅全年龄/轻度分级 · 中文与英文章节"
+    },
+    {
+      "id": "com.iduanju.comic.baozimh",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/baozimh/manifest.json",
+      "name": "包子漫画",
+      "version": "1.0.1",
+      "description": "国漫 / 日漫 / 韩漫中文漫画源（多镜像自动回退）"
+    },
+    {
+      "id": "com.iduanju.hp.cosplaytele",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/cosplaytele/manifest.json",
+      "name": "CosplayTele",
+      "version": "1.0.1",
+      "description": "CosplayTele（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.danbooru",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/danbooru/manifest.json",
+      "name": "Danbooru",
+      "version": "1.0.0",
+      "description": "二次元图片图集，保留站内安全、擦边与 R18 分级 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.ehentai",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/ehentai/manifest.json",
+      "name": "E-Hentai",
+      "version": "1.0.0",
+      "description": "历史最悠久的画廊站，标签体系完善；登录后可切换里站 ExHentai ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.gelbooru",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/gelbooru/manifest.json",
+      "name": "Gelbooru",
+      "version": "1.0.0",
+      "description": "成人美图画廊，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.nudecosplay",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/nudecosplay/manifest.json",
+      "name": "NudeCosplay",
+      "version": "1.0.1",
+      "description": "NudeCosplay（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.pixibb",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/pixibb/manifest.json",
+      "name": "PixiBB",
+      "version": "1.0.1",
+      "description": "PixiBB（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.pornpics",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/pornpics/manifest.json",
+      "name": "PornPics",
+      "version": "1.0.0",
+      "description": "国际写真图集，支持评分榜、热门、搜索与整套原图阅读 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.nhentai",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/nhentai/manifest.json",
+      "name": "nhentai",
+      "version": "1.0.0",
+      "description": "海量同人志，官方 API，支持标签语法与语言过滤 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.yandere",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/yandere/manifest.json",
+      "name": "yande.re",
+      "version": "1.0.0",
+      "description": "成人插画图库，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.iduanju.hp.wnacg",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/wnacg/manifest.json",
+      "name": "绅士漫画",
+      "version": "1.0.0",
+      "description": "汉化漫画与图集，支持多话合集和自动切换线路 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.idj.bundled.tx634",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/tx634/manifest.json",
+      "name": "634影视",
+      "version": "1.1.2",
+      "description": "634.tv：12 分区、排序筛选、搜索联想、多线路按码率择优 ｜ 18+"
+    },
+    {
+      "id": "com.idj.bundled.hanime1",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/hanime1-bundled/manifest.json",
+      "name": "Hanime1",
+      "version": "1.0.0",
+      "description": "Hanime1.me · 里番 / 泡面番 / 3DCG（MP4 直链，常需 Cloudflare 验证）"
+    },
+    {
+      "id": "com.idj.xxxtik",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/xxxtik/manifest.json",
+      "name": "XXTik",
+      "version": "1.0.1",
+      "description": "xxxtik：最新上线、本周热门、33 个标签分类、关键词搜索、详情与三线路 HLS 播放。"
+    },
+    {
+      "id": "com.idj.ext.xixizb",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/xixizb/manifest.json",
+      "name": "西西直播",
+      "version": "1.0.3",
+      "description": "西西直播（xixizb.com）：体育赛事直播 / 录像聚合。正在直播、今日赛程、即将开赛、录像回放，NBA、CBA、英超、西甲、意甲、德甲、法甲、欧冠等主要联赛；球队 / 联赛搜索。取流走站方 API 直链（/play/lines），绕开网页嵌套播放器。\n\n1.0.0：首版，Zaka 原版改写为 iDuanJu 格式。"
+    },
+    {
+      "id": "com.idj.bundled.javrate",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/javrate/manifest.json",
+      "name": "鉴黄师",
+      "version": "1.1.0",
+      "description": "鉴黄师（javrate.com）：免费 JAV 在线看，34,705 部影片、3,779 位女优，无登录无付费。最新更新、无码 / 日本 / 国产、中文字幕、无码破解、最多人看、六档女优榜，番号 / 女优搜索。\n\n取流：详情页 v2-player → 播放页签名清单 → 按码率分 720p / 1080p 线路。\n\n1.0.0：首版，移植自海阔视界规则（皇帝影院 v17）。\n\n1.1.0：取流走 Worker 清单重写代理。avking 签名 token 只认地址栏参数，分片是相对地址，播放器解析时 token 必丢（分片无 token=403，有 token=200；Referer 与 Authorization 头都不认）。Worker 把清单里的相对地址改写成带 token 的绝对地址。"
+    },
+    {
+      "id": "com.idj.bundled.huangguo-avplay",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/huangguo-avplay/manifest.json",
+      "name": "黄果短剧（AVPlay版）",
+      "version": "1.0.3",
+      "description": "黄果 AI 短剧：AI短剧 / AI漫剧，首页 / 分类 / 搜索 / 详情 / 选集 / 播放。公开接口直连，无需登录。含成人内容，请确认已满 18 岁。封面为站方 AES 加密图，插件已附 coverTransform 由宿主解密显示（v1.0.3：图片 CDN 已迁至 gwvoos.com，已适配）。"
+    },
+    {
+      "id": "com.iduanju.hp.drama91",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/drama91/manifest.json",
+      "name": "91短剧",
+      "version": "1.0.0",
+      "description": "AI短剧、漫剧与视频，支持推荐、分类、搜索和分集播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "id": "com.idj.bundled.xingseba",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/xingseba/manifest.json",
+      "name": "杏色吧",
+      "version": "1.0.0",
+      "description": "\n\n杏色吧（xingseba7.mom）：MacCMS 成人视频站。视频一区/二区/三区/四区共 30 个分类（日韩无码、国产主播、中文字幕、欧美劲爆、AI换脸等），热播榜单、分类浏览、关键词搜索；详情单集高速线路，播放页直给 m3u8。\n\n1.0.0：首版。"
+    },
+    {
+      "id": "com.idj.ext.chengzidj",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/chengzidj/manifest.json",
+      "name": "橙子短剧",
+      "version": "1.0.0",
+      "description": "橙子短剧（czfxa.com → app.cztvapp.com）：站方 1000+ 部短剧，游客身份即可看，无付费锁定集。\n\n分类：最新更新 / 热门榜 / AI短剧 / AI漫剧 / AI魔改 / 都市 反转 复仇 穿越 甜宠 标签分类；搜索支持剧名与标签。\n\n取流：站内 playback 接口现取 HLS 直链（带时效 token，每次点播现取），分片直连不中转。封面直连可用。\n\n1.0.0：按 iDuanJu 宿主 contract 重写（原版按 TVBox 形状回包，宿主读不到导致主页空白）。"
+    },
+    {
+      "id": "com.idj.ext.relang66",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/relang66/manifest.json",
+      "name": "热浪短剧",
+      "version": "1.0.2",
+      "description": "热浪短剧（relang66.com）：成人 AI 短剧站，游客身份即可用，无付费锁定集。\n\n分类：站方 7 个推荐模块（原创短剧精选 / 热门精选短剧 / 家庭伦理佳作 / 新剧抢先看 / 古装穿越精选 / 都市情感剧场 / 甜宠爱情精选）；搜索支持剧名与标签。\n\n取流：站内 /playlet/play 现取 HLS 直链（带时效 auth_key，每次点播现取），分片 AES-128 加密、播放器按清单 key 自行解密。"
+    },
+    {
+      "id": "com.pojiaai.subvod",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/subvod/manifest.json",
+      "name": "SUB影视",
+      "version": "1.1.3",
+      "description": "短剧聚合站：首页、分类、搜索、详情、播放"
+    },
+    {
+      "id": "com.iduanju.shanekids",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/shanekids/manifest.json",
+      "name": "超短剧",
+      "version": "1.0.0",
+      "description": "超短剧 · 短剧聚合站：explore/标签/搜索/详情/播放。POST /api/play 取链，从分片反推公开 CDN 目录免鉴权播放。"
+    },
+    {
+      "id": "com.iduanju.manwa",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/manwa/manifest.json",
+      "name": "漫蛙漫画",
+      "version": "1.0.0",
+      "description": "漫蛙漫画（fuwbm.cc / manwaup.cc 镜像）：最近更新、分类筛选、榜单、搜索、章节阅读。章节图片由 App 原生 AES-128-CBC 解密。"
+    },
+    {
+      "id": "com.idj.bundled.xiaohuangya",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/xiaohuangya/manifest.json",
+      "name": "小黄鸭",
+      "version": "1.0.1",
+      "description": "\n\n小黄鸭（xhytv955.biz）：MacCMS 成人视频站。17 个分类（国产传媒、自拍偷拍、日韩无码、国产主播、欧美劲爆、成人动漫、中文字幕等），最新视频、分类浏览、关键词搜索；详情与播放都走播放页，播放页直给 m3u8。\n\n1.0.1：修封面与详情不一致 + 分类乱码。"
+    },
+    {
+      "id": "com.idj.bundled.nuditok",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/nuditok/manifest.json",
+      "name": "NudiTok",
+      "version": "1.0.2",
+      "description": "NudiTok：抖音式成人短视频，竖屏无限流；热门 + 热门标签分类；直链 MP4 播放。"
+    },
+    {
+      "id": "com.idj.bundled.yuese",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/yuese/manifest.json",
+      "name": "月色视频",
+      "version": "1.0.2",
+      "description": "月色视频：17 万+部成人视频；最新 + 79 个分类 + 热门标签；AES 加密接口，直链 HLS 播放。"
+    },
+    {
+      "id": "com.idj.bundled.chigua51",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/chigua51/manifest.json",
+      "name": "51吃瓜",
+      "version": "1.0.7",
+      "description": "51吃瓜：今日吃瓜爆料、黑料内幕图文与视频；站点分类、搜索、图文详情与站内视频播放。"
     }
   ],
   "cms": []

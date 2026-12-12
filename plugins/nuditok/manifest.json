@@ -1,0 +1,45 @@
+{
+  "adult": true,
+  "author": {
+    "name": "xduo",
+    "url": "https://xduo.bbroot.com"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "NudiTok：抖音式成人短视频，竖屏无限流；热门 + 热门标签分类；直链 MP4 播放。",
+  "entry": "nuditok.js",
+  "id": "com.idj.bundled.nuditok",
+  "integrity": {
+    "files": {
+      "nuditok.js": "sha256-5YQdhStdIsJOoWJXedz+aHGDu0+eWlHnXoLqK9qOxOA="
+    }
+  },
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6.41",
+  "name": "NudiTok",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "nuditok.com",
+      "*.nuditok.com",
+      "cdn2.nuditok.com"
+    ],
+    "login": false,
+    "media": [
+      "nuditok.com",
+      "*.nuditok.com",
+      "cdn2.nuditok.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "version": "1.0.2"
+}

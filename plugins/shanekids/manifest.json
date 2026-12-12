@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.shanekids",
+  "name": "超短剧",
+  "version": "1.0.0",
+  "author": {
+    "name": "iDuanJu",
+    "contact": "https://tvriyv.shanekids.com"
+  },
+  "description": "超短剧 · 短剧聚合站：explore/标签/搜索/详情/播放。POST /api/play 取链，从分片反推公开 CDN 目录免鉴权播放。",
+  "type": "shortdrama",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "shanekids.js",
+  "permissions": {
+    "http": [
+      "tvriyv.shanekids.com",
+      "*.shanekids.com"
+    ],
+    "media": [
+      "stream.megafile.media",
+      "*.megafile.media",
+      "tvriyv.shanekids.com",
+      "*.shanekids.com"
+    ],
+    "cloudflare": false,
+    "storage": false,
+    "login": false
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "shanekids.js": "sha256-oVwXCnoRoQqbL/XGLK8Fe/kHsRptvNTJoJVAA79Rj3k="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/shanekids.idjplugin"
+  }
+}

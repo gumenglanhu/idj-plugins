@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.manwa",
+  "name": "漫蛙漫画",
+  "version": "1.0.0",
+  "author": {
+    "name": "iDuanJu 社区",
+    "contact": "https://fuwbm.cc/"
+  },
+  "description": "漫蛙漫画（fuwbm.cc / manwaup.cc 镜像）：最近更新、分类筛选、榜单、搜索、章节阅读。章节图片由 App 原生 AES-128-CBC 解密。",
+  "type": "comic",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "manwa.js",
+  "permissions": {
+    "http": [
+      "fuwbm.cc",
+      "fuwbp.cc",
+      "manwaup.cc",
+      "manwaun.cc",
+      "manwail.cc",
+      "manwaq.cc",
+      "manwa.me",
+      "www.manwa.me",
+      "manwa.cc",
+      "www.manwa.cc"
+    ],
+    "media": [
+      "mwfimsvfast40.cc",
+      "*.mwfimsvfast40.cc",
+      "newmwtuyuan26.cc",
+      "*.newmwtuyuan26.cc",
+      "newmwtuyuan27.cc",
+      "*.newmwtuyuan27.cc",
+      "mwapimgs.cc",
+      "*.mwapimgs.cc"
+    ],
+    "cloudflare": false,
+    "storage": true,
+    "login": false
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+  ],
+  "settings": [
+    {
+      "key": "mirror",
+      "name": "镜像",
+      "type": "select",
+      "default": "自动",
+      "options": [
+        "自动",
+        "manwaup.cc",
+        "manwaun.cc",
+        "manwail.cc",
+        "manwaq.cc"
+      ]
+    }
+  ],
+  "integrity": {
+    "files": {
+      "manwa.js": "sha256-eFPH/xCJR6bw/T4ySImrAF55xX7wzBsu7Aq56xiTv5I="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/manwa.idjplugin"
+  }
+}
