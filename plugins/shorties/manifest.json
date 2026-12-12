@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.shorties",
+  "name": "Pornhub Shorties",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "竖屏短视频推荐，上下滑动连续播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "shortdrama",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "shorties.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.pornhub.com",
+      "pornhub.com"
+    ],
+    "media": [
+      "*.phncdn.com",
+      "*.pornhub.com",
+      "phncdn.com",
+      "pornhub.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "shorties.js": "sha256-26LNao9TogDGj4Ct0/t7I1sg6B+VOY+xdFQzXX6wRHY="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-shorties.idjplugin"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.hentaihaven",
+  "name": "HentaiHaven",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "里番目录、搜索与 HLS 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "hentaihaven.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.hentaihaven.xxx",
+      "hentaihaven.xxx"
+    ],
+    "media": [
+      "*.hentaihaven.xxx",
+      "hentaihaven.xxx"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "hentaihaven.js": "sha256-Bff+yut5Gfwtbiq80J+2oyrXU/XJkYg9Xs7K7ZJs4hw="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-hentaihaven.idjplugin"
+  }
+}

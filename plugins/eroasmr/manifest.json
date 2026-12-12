@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.eroasmr",
+  "name": "EroASMR",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "真人 ASMR 视频，支持浏览和搜索 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "eroasmr.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.eroasmr.com",
+      "eroasmr.com"
+    ],
+    "media": [
+      "*.eroasmr.com",
+      "eroasmr.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "eroasmr.js": "sha256-GPiNTczsLpgO10WyA3c1S2MB3Mz8btOf2RvPVL8kW5o="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-eroasmr.idjplugin"
+  }
+}

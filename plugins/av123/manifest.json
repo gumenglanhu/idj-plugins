@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.av123",
+  "name": "123AV",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "JAV 视频，支持推荐、热门、搜索与 HLS 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "av123.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.123av.com",
+      "*.123av.me",
+      "*.sadie-shop.site",
+      "123av.com",
+      "123av.me",
+      "sadie-shop.site"
+    ],
+    "media": [
+      "*.123av.com",
+      "*.123av.me",
+      "*.deepfreespace.site",
+      "*.sadie-shop.site",
+      "123av.com",
+      "123av.me",
+      "deepfreespace.site",
+      "sadie-shop.site"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "av123.js": "sha256-6dqPWFLI94mu/Qo3ceEcjUTIBUfhHxUB22NrOr88W+o="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-av123.idjplugin"
+  }
+}

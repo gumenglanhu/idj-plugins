@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.iwara",
+  "name": "Iwara",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "动画与创作视频，支持搜索、分级与多清晰度播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "iwara.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.iwara.tv",
+      "iwara.tv"
+    ],
+    "media": [
+      "*.iwara.tv",
+      "iwara.tv"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "iwara.js": "sha256-peW2NksNPosi5gFxnRxIIpYPRkwJAiPnI9Iy2kQ++RY="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-iwara.idjplugin"
+  }
+}

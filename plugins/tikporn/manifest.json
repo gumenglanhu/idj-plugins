@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.tikporn",
+  "name": "Tik.porn",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "竖屏短视频推荐，支持连续播放和搜索 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "shortdrama",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "tikporn.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.tik.porn",
+      "tik.porn"
+    ],
+    "media": [
+      "*.tik.porn",
+      "tik.porn"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "tikporn.js": "sha256-g0NQMOwFQf2ZDST7GZbtiSkwXihLXW7PcwjtkPjslRc="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-tikporn.idjplugin"
+  }
+}

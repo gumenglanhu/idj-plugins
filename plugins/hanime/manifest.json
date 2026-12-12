@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.hanime",
+  "name": "Hanime.tv",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "里番目录、排行与搜索；支持应用内多清晰度播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "hanime.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.freeanimehentai.net",
+      "*.hanime-cdn.com",
+      "*.hanime.tv",
+      "freeanimehentai.net",
+      "hanime-cdn.com",
+      "hanime.tv"
+    ],
+    "media": [
+      "*.freeanimehentai.net",
+      "*.hanime-cdn.com",
+      "*.hanime.tv",
+      "*.vdownloaders.com",
+      "freeanimehentai.net",
+      "hanime-cdn.com",
+      "hanime.tv",
+      "vdownloaders.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "hanime.js": "sha256-DPxSmT+AiywTcnovHPZ2ExMOWYK73q41MfEKcw9NUrA="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-hanime.idjplugin"
+  }
+}

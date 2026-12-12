@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.swag-shortvideo",
+  "name": "SWAG 短视频",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "台湾与日本成人短视频，支持原生播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "shortdrama",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "swag-shortvideo.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.swag.live",
+      "swag.live"
+    ],
+    "media": [
+      "*.swag.live",
+      "swag.live"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "swag-shortvideo.js": "sha256-f0P1dKTTGTHeVHHtxIsizYvjyRsZt4PMWtXKMTKqnr0="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-swag-shortvideo.idjplugin"
+  }
+}

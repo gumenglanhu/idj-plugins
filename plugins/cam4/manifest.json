@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.cam4",
+  "name": "CAM4",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "公开直播间 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "cam4.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.cam4.com",
+      "*.firebaseio.com",
+      "*.googleapis.com",
+      "cam4.com",
+      "firebaseio.com",
+      "googleapis.com"
+    ],
+    "media": [
+      "*.cam4.com",
+      "*.firebaseio.com",
+      "*.googleapis.com",
+      "*.xcdnpro.com",
+      "cam4.com",
+      "firebaseio.com",
+      "googleapis.com",
+      "xcdnpro.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "cam4.js": "sha256-nY2S++y0QaAL7CDrxiio/nZRHf159mvlxZ1D8UQsEzI="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-cam4.idjplugin"
+  }
+}

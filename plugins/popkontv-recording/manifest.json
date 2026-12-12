@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.popkontv-recording",
+  "name": "PopkonTV 录播",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "韩国主播录播，支持推荐、分页与 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "popkontv-recording.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.popkontv.com",
+      "popkontv.com"
+    ],
+    "media": [
+      "*.hscdn.com",
+      "*.popkontv.com",
+      "hscdn.com",
+      "popkontv.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "popkontv-recording.js": "sha256-jtPeWZIcwehYagSkVrNaFw0udRFy6jYuwu/BgRPRX5Y="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-popkontv-recording.idjplugin"
+  }
+}

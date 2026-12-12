@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "com.iduanju.huangguo",
   "name": "黄果短剧",
-  "version": "1.1.17",
+  "version": "1.1.23",
   "author": {
     "name": "iDuanJu"
   },
@@ -28,7 +28,11 @@
       "hgai12.com",
       "huangguo.video",
       "*.cloudfront.net",
-      "*.adjykj.com"
+      "*.adjykj.com",
+      "yydsys.qzz.io",
+      "0m7aweg50e.duoapps.workers.dev",
+      "*.jshdwz.cn",
+      "*.hfdqcn.cn"
     ],
     "media": [
       "*.tjyyjk.cn",
@@ -37,7 +41,11 @@
       "*.lkkwip.cn",
       "huangguo.video",
       "*.cloudfront.net",
-      "*.adjykj.com"
+      "*.adjykj.com",
+      "yydsys.qzz.io",
+      "0m7aweg50e.duoapps.workers.dev",
+      "*.jshdwz.cn",
+      "*.hfdqcn.cn"
     ]
   },
   "capabilities": [
@@ -49,7 +57,7 @@
   ],
   "integrity": {
     "files": {
-      "huangguo.js": "sha256-P5LSngIGdE6uQbOZDyQ3Wad9YSjpJ/UeDGhxjntnEzE="
+      "huangguo.js": "sha256-h1Z/eeoDLkbdiKq8FNQJnmNJMdaON4RP+NfZlHLix94="
     }
   }
 }

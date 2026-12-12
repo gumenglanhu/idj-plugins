@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hongguo",
+  "name": "红果短剧",
+  "version": "2.0.20",
+  "author": {
+    "name": "iDuanJu"
+  },
+  "description": "红果免费短剧完整版：全维度榜单与筛选、搜索与联想、剧星榜与演员主页、多季切换、官方弹幕、扫码登录与云端同步",
+  "type": "shortdrama",
+  "adult": false,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "hongguo-iduanju.js",
+  "loginUrl": "https://hongguoduanju.com/",
+  "permissions": {
+    "http": [
+      "hongguoduanju.com",
+      "log.snssdk.com",
+      "reading.snssdk.com",
+      "*.snssdk.com",
+      "*.fqnovel.com",
+      "api5-normal-sinfonlinea.fqnovel.com",
+      "api5-normal-sinfonlineb.fqnovel.com",
+      "api5-normal-sinfonlinec.fqnovel.com",
+      "api5-normal-hl.fqnovel.com",
+      "api5-normal-lf.fqnovel.com",
+      "api5-normal.fqnovel.com",
+      "log5-applog-lf.fqnovel.com",
+      "log5-applog-hl.fqnovel.com",
+      "*.bytedanceapi.com",
+      "*.byteimg.com",
+      "*.pstatp.com"
+    ],
+    "media": [
+      "*.fqnovelpic.com",
+      "*.qznovelpic.com",
+      "*.douyinpic.com",
+      "*.byteimg.com",
+      "*.ibyteimg.com",
+      "*.toutiaoimg.com",
+      "*.pstatp.com",
+      "*.snssdk.com",
+      "*.bytecdn.cn",
+      "*.bytegecko.com",
+      "*.fqnovelstatic.com",
+      "*.volces.com",
+      "*.qznovelvod.com",
+      "*.fqnovelvod.com",
+      "*.douyinvod.com"
+    ],
+    "storage": true,
+    "login": true,
+    "cookieShare": [
+      {
+        "from": "hongguoduanju.com",
+        "to": [
+          "api5-normal-sinfonlinea.fqnovel.com",
+          "api5-normal-sinfonlineb.fqnovel.com",
+          "api5-normal-sinfonlinec.fqnovel.com",
+          "reading.snssdk.com"
+        ],
+        "names": [
+          "sessionid",
+          "sessionid_ss",
+          "sid_tt",
+          "sid_guard",
+          "uid_tt",
+          "uid_tt_ss",
+          "sid_ucp_v1",
+          "ssid_ucp_v1",
+          "passport_auth_status",
+          "passport_auth_status_ss"
+        ]
+      }
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "suggestions",
+    "detail",
+    "play",
+    "danmaku",
+    "filterPanel",
+    "peopleRank",
+    "person",
+    "authQrStart",
+    "authQrPoll",
+    "accountProfile",
+    "accountLogout",
+    "accountHistory",
+    "accountReportProgress",
+    "accountFavorites",
+    "accountSetFavorite"
+  ],
+  "integrity": {
+    "files": {
+      "hongguo-iduanju.js": "sha256-82JzEPN8HBqumLyGtRuIvcreM/crquL+FRHFW0lj/lE="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hongguo.idjplugin"
+  }
+}

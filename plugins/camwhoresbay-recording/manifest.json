@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.camwhoresbay-recording",
+  "name": "CamwhoresBay 亚洲录播",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "韩国、日本与中国主播录播，支持搜索和 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "camwhoresbay-recording.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.camwhoresbay.com",
+      "camwhoresbay.com"
+    ],
+    "media": [
+      "*.camwhoresbay.com",
+      "*.cdntrex.com",
+      "camwhoresbay.com",
+      "cdntrex.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "camwhoresbay-recording.js": "sha256-eBG3ozDIczqxnsJkS5i35oBajOEGGEyhqqQg57sVBMI="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-camwhoresbay-recording.idjplugin"
+  }
+}
