@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.ixxx",
+  "name": "iXXX",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "综合成人视频搜索，常见来源优先原生播放，其他来源使用网页播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "ixxx.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.abxxx.com",
+      "*.eporner.com",
+      "*.ixxx.com",
+      "*.pornl.com",
+      "*.porntop.com",
+      "*.txxx.me",
+      "*.xmilf.com",
+      "abxxx.com",
+      "eporner.com",
+      "ixxx.com",
+      "pornl.com",
+      "porntop.com",
+      "txxx.me",
+      "xmilf.com"
+    ],
+    "media": [
+      "*.abxxx.com",
+      "*.ahcdn.com",
+      "*.eporner.com",
+      "*.ixxx.com",
+      "*.pornl.com",
+      "*.porntop.com",
+      "*.txxx.me",
+      "*.xmilf.com",
+      "abxxx.com",
+      "ahcdn.com",
+      "eporner.com",
+      "ixxx.com",
+      "pornl.com",
+      "porntop.com",
+      "txxx.me",
+      "xmilf.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "ixxx.js": "sha256-4L/56IknYF6laWPhGwzwm7Ooegu7f26UaJQF41EGMbQ="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-ixxx.idjplugin"
+  }
+}

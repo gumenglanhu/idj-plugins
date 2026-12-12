@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.comic.mangadex",
+  "name": "MangaDex",
+  "version": "1.0.1",
+  "author": {
+    "name": "iDuanJu"
+  },
+  "description": "MangaDex 官方公开 API · 仅全年龄/轻度分级 · 中文与英文章节",
+  "type": "comic",
+  "adult": false,
+  "language": [
+    "zh",
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "mangadex.js",
+  "permissions": {
+    "http": [
+      "api.mangadex.org"
+    ],
+    "media": [
+      "uploads.mangadex.org",
+      "*.mangadex.network",
+      "api.mangadex.org"
+    ],
+    "storage": false,
+    "login": false
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+  ],
+  "settings": [],
+  "integrity": {
+    "files": {
+      "mangadex.js": "sha256-vB8yDoUkyKaPzel61BHjknYpKjhZejnU1gH9sReCPU0="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/mangadex.idjplugin"
+  }
+}

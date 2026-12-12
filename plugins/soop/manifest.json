@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.soop",
+  "name": "SOOP",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "韩国性感舞蹈与比基尼直播，按原站标签筛选 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "soop.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.sooplive.co.kr",
+      "*.sooplive.com",
+      "sooplive.co.kr",
+      "sooplive.com"
+    ],
+    "media": [
+      "*.sooplive.co.kr",
+      "*.sooplive.com",
+      "sooplive.co.kr",
+      "sooplive.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "soop.js": "sha256-quO5UbzpXY+/klEzbXbv4UV6ehnsWuLNsYQaSyPlT8U="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-soop.idjplugin"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.tubesafari",
+  "name": "TubeSafari",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "综合成人视频搜索，常见来源优先原生播放，其他来源使用网页播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "tubesafari.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.nv7s.com",
+      "*.others-cdn.com",
+      "*.phncdn.com",
+      "*.pornhub.com",
+      "*.pornl.com",
+      "*.tubesafari.com",
+      "*.txxx.me",
+      "*.txxx.tube",
+      "*.xhcdn.com",
+      "*.xvideos.com",
+      "nv7s.com",
+      "others-cdn.com",
+      "phncdn.com",
+      "pornhub.com",
+      "pornl.com",
+      "tubesafari.com",
+      "txxx.me",
+      "txxx.tube",
+      "xhcdn.com",
+      "xvideos.com"
+    ],
+    "media": [
+      "*.nv7s.com",
+      "*.others-cdn.com",
+      "*.phncdn.com",
+      "*.pornhub.com",
+      "*.pornl.com",
+      "*.tubesafari.com",
+      "*.txxx.me",
+      "*.txxx.tube",
+      "*.xhcdn.com",
+      "*.xvideos-cdn.com",
+      "nv7s.com",
+      "others-cdn.com",
+      "phncdn.com",
+      "pornhub.com",
+      "pornl.com",
+      "tubesafari.com",
+      "txxx.me",
+      "txxx.tube",
+      "xhcdn.com",
+      "xvideos-cdn.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "tubesafari.js": "sha256-2sGe/tGJbkdiDCpFIBV0DBONeOxso69CO0suVTKJ8Kc="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-tubesafari.idjplugin"
+  }
+}

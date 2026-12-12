@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.thumbzilla",
+  "name": "Thumbzilla",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "成人视频，支持热门、搜索和多清晰度 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "thumbzilla.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.thumbzilla.com",
+      "thumbzilla.com"
+    ],
+    "media": [
+      "*.phncdn.com",
+      "*.thumbzilla.com",
+      "*.ypncdn.com",
+      "phncdn.com",
+      "thumbzilla.com",
+      "ypncdn.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "thumbzilla.js": "sha256-D6JtEYrlurPJMGkh8xGW/lo/CThztAS1HcHG3+il7zU="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-thumbzilla.idjplugin"
+  }
+}

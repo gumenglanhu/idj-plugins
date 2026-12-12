@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.gelbooru",
+  "name": "Gelbooru",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "成人美图画廊，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "comic",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "gelbooru.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.gelbooru.com",
+      "gelbooru.com"
+    ],
+    "media": [
+      "*.gelbooru.com",
+      "gelbooru.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+  ],
+  "integrity": {
+    "files": {
+      "gelbooru.js": "sha256-wrSckNmoY+RYVRjJqBfUyIkbpxrSI546mpBcjB3v/QA="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-gelbooru.idjplugin"
+  }
+}

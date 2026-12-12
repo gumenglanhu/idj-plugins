@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.xlovecam",
+  "name": "XloveCam",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "公开直播间 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "xlovecam.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.wlresources.com",
+      "*.xlovecam.com",
+      "wlresources.com",
+      "xlovecam.com"
+    ],
+    "media": [
+      "*.wlresources.com",
+      "*.xlovecam.com",
+      "wlresources.com",
+      "xlovecam.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "xlovecam.js": "sha256-Op1sTS9/74iyjec4PHp8/EXxVyxdPCuooK6b3tcgmVE="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-xlovecam.idjplugin"
+  }
+}

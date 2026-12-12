@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.cosplaytele",
+  "name": "CosplayTele",
+  "version": "1.0.1",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "CosplayTele（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "comic",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "cosplaytele.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.cosplaytele.com",
+      "cosplaytele.com"
+    ],
+    "media": [
+      "*.cosplaytele.com",
+      "*.wp.com",
+      "cosplaytele.com",
+      "wp.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+  ],
+  "integrity": {
+    "files": {
+      "cosplaytele.js": "sha256-vYpti29Ma51KGwHGFfPCqvXXcgsi1kz2lyL22bHsf54="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-cosplaytele.idjplugin"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.spankbang",
+  "name": "SpankBang",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "综合成人视频，支持推荐、搜索与多清晰度MP4；站点验证在后台处理 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "spankbang.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.spankbang.com",
+      "spankbang.com"
+    ],
+    "media": [
+      "*.sb-cd.com",
+      "*.spankbang.com",
+      "sb-cd.com",
+      "spankbang.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "spankbang.js": "sha256-n8wncyxkM8wZAhs718ntfYUPAuYX6wTR+fEolkd3HbE="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-spankbang.idjplugin"
+  }
+}

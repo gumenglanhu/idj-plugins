@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.supjav",
+  "name": "SupJav",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "JAV 视频，支持热门、搜索与多线路播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "supjav-hp.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.supjav.com",
+      "*.supremejav.com",
+      "supjav.com",
+      "supremejav.com"
+    ],
+    "media": [
+      "*.supjav.com",
+      "*.supremejav.com",
+      "supjav.com",
+      "supremejav.com"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "supjav-hp.js": "sha256-dXWYJulDsdxCeVteWXZL/iVqBJI7gCEeZOtIaJDs5p8="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-supjav.idjplugin"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.ehentai",
+  "name": "E-Hentai",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "历史最悠久的画廊站，标签体系完善；登录后可切换里站 ExHentai ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "comic",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "ehentai.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.e-hentai.org",
+      "*.exhentai.org",
+      "e-hentai.org",
+      "exhentai.org"
+    ],
+    "media": [
+      "*.e-hentai.org",
+      "*.ehgt.org",
+      "*.exhentai.org",
+      "*.hath.network",
+      "e-hentai.org",
+      "ehgt.org",
+      "exhentai.org",
+      "hath.network"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+  ],
+  "integrity": {
+    "files": {
+      "ehentai.js": "sha256-Ao+fSXlrBXkYsrJwf/VbNt3Q4kMgBtfdOG7VS0XVZEw="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-ehentai.idjplugin"
+  }
+}

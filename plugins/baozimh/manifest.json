@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.comic.baozimh",
+  "name": "包子漫画",
+  "version": "1.0.1",
+  "author": {
+    "name": "iDuanJu"
+  },
+  "description": "国漫 / 日漫 / 韩漫中文漫画源（多镜像自动回退）",
+  "type": "comic",
+  "adult": false,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "baozimh.js",
+  "permissions": {
+    "http": [
+      "cn.webmota.com",
+      "www.webmota.com",
+      "cn.baozimh.com",
+      "www.baozimh.com"
+    ],
+    "media": [
+      "*.baozimh.com",
+      "*.webmota.com",
+      "*.bzcdn.net",
+      "*.baozicdn.com"
+    ],
+    "storage": false,
+    "login": false
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+  ],
+  "settings": [],
+  "integrity": {
+    "files": {
+      "baozimh.js": "sha256-65rUhgUhqy/esgvGUr064AvTiXq2wT8HDE19QRg0UU4="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/baozimh.idjplugin"
+  }
+}
