@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "com.idj.bundled.javdb",
+  "name": "JavDB",
+  "version": "1.0.0",
+  "author": {
+    "name": "AVPlay逆向"
+  },
+  "description": "JavDB 番号库：有码 / 无码 / 欧美 / FC2 / 动漫最新、排行榜（日 / 周 / 月）、按番号或关键词搜索，详情带标签与演员，播放走 JavMenu 多线路 m3u8。最新列表直连 JavDB 官方 App 接口、免登录；搜索 / 排行 / 详情 / 播放走 JavMenu（JavDB 接口这几项需账号登录）。新片可能暂无在线线路。含成人内容，请确认已满 18 岁。\n标签：JavDB、番号、有码、无码、FC2、排行榜、JavMenu、成人",
+  "type": "shortdrama",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "javdb.js",
+  "permissions": {
+    "http": [
+      "jdforrepam.com",
+      "javmenu.com",
+      "*.javmenu.com"
+    ],
+    "media": [
+      "*.mllsh.com",
+      "*.jdbstatic.com",
+      "*.cdn2020.com",
+      "*.9989641.xyz",
+      "*.sl2025p.com",
+      "*.sex8sex866.com",
+      "*.sex8sex833.com",
+      "javmenu.com",
+      "*.javmenu.com"
+    ],
+    "cloudflare": false,
+    "storage": false,
+    "login": false
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "settings": [],
+  "integrity": {
+    "files": {
+      "javdb.js": "sha256-bilnMxQAYZ0ZzhQh4h7FyuZEcSm/FmOIgyKCS0vEONg="
+    }
+  }
+}

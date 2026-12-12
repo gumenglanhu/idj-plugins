@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "author": {
+    "name": "AVPlay逆向"
+  },
+  "type": "video",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "av01.js",
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "settings": [],
+  "id": "com.idj.bundled.av01",
+  "name": "AV01",
+  "description": "AV01（av01.media）高品质免费 AV 流媒体：最新 / 热门 / 热门标签分类、番号与关键词搜索、中文标题与简介、女优 / 片商 / 标签齐全的详情页，最高 1080p HLS 播放。公开接口直连，无需登录；封面与播放凭证由插件自动向站方 geo/CDN 接口换取。含成人内容，请确认已满 18 岁。\n标签：AV01, 日本AV, 中文标题, 最新, 热门, 1080p, 无需登录",
+  "permissions": {
+    "http": [
+      "www.av01.media",
+      "files.iw01.xyz",
+      "customers.iw01.xyz"
+    ],
+    "media": [
+      "*.av01.media",
+      "*.av01.tv",
+      "customers.iw01.xyz",
+      "files.iw01.xyz"
+    ],
+    "cloudflare": false,
+    "storage": true,
+    "login": false
+  },
+  "integrity": {
+    "files": {
+      "av01.js": "sha256-ZwPj2qv2toMhxE+BbFhCLCDDc/BTdQ7kpSqxgOuGzug="
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "author": {
+    "name": "AVPlay逆向"
+  },
+  "type": "video",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "sgpi.js",
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "settings": [],
+  "id": "com.idj.bundled.sgpi",
+  "name": "SGPi 色批派",
+  "description": "SGPi（色批派）：视频 / AV新闻 / 漫画 / 故事四大页签，与 AVPlay 内结构一致。加密接口直连、免登录；视频类可直接播放（HLS），图文类正文全文在详情简介中展示。含成人内容，请确认已满 18 岁。\n标签：视频、AV新闻、漫画、故事、图文、解说",
+  "permissions": {
+    "http": [
+      "api.b7f3192.com",
+      "api.b3d530f.com",
+      "api.6b18726.com",
+      "api.7d87e17.com"
+    ],
+    "media": [
+      "api.b7f3192.com",
+      "api.b3d530f.com",
+      "api.6b18726.com",
+      "api.7d87e17.com",
+      "img.2ktdfje.top",
+      "jmtp731.zbx999.com",
+      "*.hxzhyl.com"
+    ],
+    "cloudflare": false,
+    "storage": true,
+    "login": false
+  },
+  "integrity": {
+    "files": {
+      "sgpi.js": "sha256-/7M8mNSjsz85o2BDjFzbG6gENADhPUYVC1PDzlHeH60="
+    }
+  }
+}

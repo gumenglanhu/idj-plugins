@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "com.idj.bundled.mtsp-s51",
+  "name": "S51视频",
+  "version": "1.0.8",
+  "description": "S51 视频：成人长视频站。首页推荐 / 41 个分类 / 搜索 / 详情 / 播放。匿名初始化，无需注册登录，封面自动解密显示。注意：匿名账号有免费观看次数限制，金币 / VIP 内容无法播放。含成人内容，请确认已满 18 岁。\n标签：成人视频 · 长视频 · 41 分类 · 免登录",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "mtsp-s51.js",
+  "permissions": {
+    "http": [
+      "flogic.shecross.com",
+      "fcache.shecross.com",
+      "flogic.shecurrently.com",
+      "fcache.shecurrently.com",
+      "flogic.shecurrent.com",
+      "fcache.shecurrent.com",
+      "flogic.shecultural.com",
+      "fcache.shecultural.com",
+      "fec2.rgptrdv.cn",
+      "fec2.ayhapf.com",
+      "fec.mtz02.com",
+      "fec.mtz04.com",
+      "fdc.mtz02.com",
+      "fdc.mmtt01.com",
+      "flogic.zohuasi.cn",
+      "fcache.zohuasi.cn",
+      "flogic.daoxdc.com",
+      "fcache.daoxdc.com"
+    ],
+    "media": [
+      "flogic.shecross.com",
+      "fcache.shecross.com",
+      "flogic.shecurrently.com",
+      "fcache.shecurrently.com",
+      "flogic.shecurrent.com",
+      "fcache.shecurrent.com",
+      "flogic.shecultural.com",
+      "fcache.shecultural.com",
+      "fec2.rgptrdv.cn",
+      "fec2.ayhapf.com",
+      "fec.mtz02.com",
+      "fec.mtz04.com",
+      "fdc.mtz02.com",
+      "fdc.mmtt01.com",
+      "*.rgptrdv.cn",
+      "*.ayhapf.com",
+      "*.mtz02.com",
+      "*.mtz04.com",
+      "*.mmtt01.com",
+      "flogic.zohuasi.cn",
+      "fcache.zohuasi.cn",
+      "flogic.daoxdc.com",
+      "fcache.daoxdc.com"
+    ],
+    "cloudflare": false,
+    "storage": false,
+    "login": false
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "settings": [],
+  "integrity": {
+    "files": {
+      "mtsp-s51.js": "sha256-D7JLt+yOEej0mpPseKhWUNDGlf5wQdXw9yTPp1VngGQ="
+    }
+  },
+  "author": {
+    "name": "APK逆向"
+  }
+}

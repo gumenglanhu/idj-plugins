@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "author": {
+    "name": "AVPlay逆向"
+  },
+  "type": "video",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "xchina.js",
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "settings": [],
+  "id": "com.idj.bundled.xchina",
+  "name": "XChina",
+  "description": "XChina（xchina.co）：华语AV / 模特私拍 / 素人自拍 / 其他视频四大系列，与 AVPlay 内结构一致。站点 HTML 直连解析、免登录，支持分类 / 搜索 / 详情 / 播放。注意：该站有 Cloudflare 防护，个别网络会被 403 拦截，需换网络或节点。含成人内容，请确认已满 18 岁。\n标签：华语AV、模特私拍、素人自拍、其他视频",
+  "permissions": {
+    "http": [
+      "xchina.co",
+      "*.xchina.co"
+    ],
+    "media": [
+      "xchina.co",
+      "*.xchina.co"
+    ],
+    "cloudflare": false,
+    "storage": true,
+    "login": false
+  },
+  "integrity": {
+    "files": {
+      "xchina.js": "sha256-+WM5aSXnqIySKeus+sQGb0S2RivaJl7++Q5RLBe0xJA="
+    }
+  }
+}

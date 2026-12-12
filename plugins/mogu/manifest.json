@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "com.idj.bundled.mogu",
+  "name": "蘑菇",
+  "version": "1.0.4",
+  "author": {
+    "name": "APK逆向"
+  },
+  "description": "蘑菇视频：成人长视频站。首页推荐 / 95 个分类 / 搜索 / 详情 / 播放，三条播放线路（默认 / 海外 / 优化）可切换。无需注册登录，接口域名自动发现更新，封面自动解密显示。含成人内容，请确认已满 18 岁。\n标签：成人视频 · 长视频 · 分类齐全 · 免登录 · 多线路",
+  "type": "shortdrama",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "mogu.js",
+  "permissions": {
+    "http": [
+      "*.jzzxtg.com",
+      "jzzxtg.com",
+      "dns.google",
+      "doh.pub",
+      "dns.alidns.com",
+      "*.mgsp.me",
+      "mgsp.me"
+    ],
+    "media": [
+      "*.winitss.cn",
+      "winitss.cn",
+      "*.mldbf.cc",
+      "*.51danshang.cn"
+    ],
+    "cloudflare": false,
+    "storage": true,
+    "login": false
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "settings": [],
+  "integrity": {
+    "files": {
+      "mogu.js": "sha256-NcEmQNBTg6tFHf4S9YMC3KeqbIe3EFr4OKhkk0IF6Xc="
+    }
+  }
+}

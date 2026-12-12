@@ -1,6 +1,6 @@
 {
   "name": "我的插件订阅",
-  "count": 131,
+  "count": 137,
   "plugins": [
     {
       "id": "com.idj.bundled.hongguo",
@@ -1347,6 +1347,48 @@
       "name": "ZRF聚合",
       "version": "1.0.15",
       "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/zrfme/manifest.json"
+    },
+    {
+      "id": "com.idj.bundled.mogu",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/mogu/manifest.json",
+      "name": "蘑菇",
+      "version": "1.0.4",
+      "description": "蘑菇视频：成人长视频站。首页推荐 / 95 个分类 / 搜索 / 详情 / 播放，三条播放线路（默认 / 海外 / 优化）可切换。无需注册登录，接口域名自动发现更新，封面自动解密显示。含成人内容，请确认已满 18 岁。\n标签：成人视频 · 长视频 · 分类齐全 · 免登录 · 多线路"
+    },
+    {
+      "id": "com.idj.bundled.mtsp-s51",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/mtsp-s51/manifest.json",
+      "name": "S51视频",
+      "version": "1.0.8",
+      "description": "S51 视频：成人长视频站。首页推荐 / 41 个分类 / 搜索 / 详情 / 播放。匿名初始化，无需注册登录，封面自动解密显示。注意：匿名账号有免费观看次数限制，金币 / VIP 内容无法播放。含成人内容，请确认已满 18 岁。\n标签：成人视频 · 长视频 · 41 分类 · 免登录"
+    },
+    {
+      "id": "com.idj.bundled.av01",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/av01/manifest.json",
+      "name": "AV01",
+      "version": "1.0.0",
+      "description": "AV01（av01.media）高品质免费 AV 流媒体：最新 / 热门 / 热门标签分类、番号与关键词搜索、中文标题与简介、女优 / 片商 / 标签齐全的详情页，最高 1080p HLS 播放。公开接口直连，无需登录；封面与播放凭证由插件自动向站方 geo/CDN 接口换取。含成人内容，请确认已满 18 岁。\n标签：AV01, 日本AV, 中文标题, 最新, 热门, 1080p, 无需登录"
+    },
+    {
+      "id": "com.idj.bundled.javdb",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/javdb/manifest.json",
+      "name": "JavDB",
+      "version": "1.0.0",
+      "description": "JavDB 番号库：有码 / 无码 / 欧美 / FC2 / 动漫最新、排行榜（日 / 周 / 月）、按番号或关键词搜索，详情带标签与演员，播放走 JavMenu 多线路 m3u8。最新列表直连 JavDB 官方 App 接口、免登录；搜索 / 排行 / 详情 / 播放走 JavMenu（JavDB 接口这几项需账号登录）。新片可能暂无在线线路。含成人内容，请确认已满 18 岁。\n标签：JavDB、番号、有码、无码、FC2、排行榜、JavMenu、成人"
+    },
+    {
+      "id": "com.idj.bundled.sgpi",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/sgpi/manifest.json",
+      "name": "SGPi 色批派",
+      "version": "1.0.0",
+      "description": "SGPi（色批派）：视频 / AV新闻 / 漫画 / 故事四大页签，与 AVPlay 内结构一致。加密接口直连、免登录；视频类可直接播放（HLS），图文类正文全文在详情简介中展示。含成人内容，请确认已满 18 岁。\n标签：视频、AV新闻、漫画、故事、图文、解说"
+    },
+    {
+      "id": "com.idj.bundled.xchina",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/xchina/manifest.json",
+      "name": "XChina",
+      "version": "1.0.0",
+      "description": "XChina（xchina.co）：华语AV / 模特私拍 / 素人自拍 / 其他视频四大系列，与 AVPlay 内结构一致。站点 HTML 直连解析、免登录，支持分类 / 搜索 / 详情 / 播放。注意：该站有 Cloudflare 防护，个别网络会被 403 拦截，需换网络或节点。含成人内容，请确认已满 18 岁。\n标签：华语AV、模特私拍、素人自拍、其他视频"
     }
   ],
   "cms": []
