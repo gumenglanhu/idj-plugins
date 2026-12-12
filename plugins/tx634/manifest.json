@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "com.idj.bundled.tx634",
+  "name": "634影视",
+  "version": "1.1.2",
+  "author": {
+    "name": "YG",
+    "contact": "https://github.com/my-name-is-alan/idj-plugins"
+  },
+  "description": "634.tv：12 分区、排序筛选、搜索联想、多线路按码率择优 ｜ 18+",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6.50",
+  "entry": "tx634.js",
+  "permissions": {
+    "http": [
+      "*.97img.com",
+      "*.98cdn.vip",
+      "*.cdn2020.com",
+      "*.hs100.top",
+      "*.jpm3u8.vip",
+      "*.thm3u8.co",
+      "634.tv",
+      "98jpm3u8.vip"
+    ],
+    "media": [
+      "*.634.tv",
+      "*.97img.com",
+      "*.98cdn.vip",
+      "*.98jpg1.vip",
+      "*.cctv05.com",
+      "*.cdn2020.com",
+      "*.hs100.top",
+      "*.jpm3u8.vip",
+      "*.qmjpg20.xyz",
+      "*.thjpg16.vip",
+      "*.thm3u8.co",
+      "634.tv",
+      "98cdn.vip",
+      "98jpm3u8.vip"
+    ],
+    "cloudflare": true,
+    "storage": false
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "suggestions",
+    "detail",
+    "play",
+    "filterPanel"
+  ],
+  "settings": [],
+  "integrity": {
+    "files": {
+      "tx634.js": "sha256-X4g4PUijs0jjoRKF0KPWye2S1HuX8oBDBT3oUOy3WqQ="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/com.idj.bundled.tx634.idjplugin"
+  }
+}

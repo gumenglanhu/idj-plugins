@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.wnacg",
+  "name": "绅士漫画",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "汉化漫画与图集，支持多话合集和自动切换线路 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "comic",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "wnacg.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.wn001.cfd",
+      "*.wn002.cfd",
+      "*.wn10.cfd",
+      "*.wnacg.com",
+      "*.wnacg.ru",
+      "*.wnacg01.link",
+      "*.wnacg02.link",
+      "wn001.cfd",
+      "wn002.cfd",
+      "wn10.cfd",
+      "wnacg.com",
+      "wnacg.ru",
+      "wnacg01.link",
+      "wnacg02.link"
+    ],
+    "media": [
+      "*.wn001.cfd",
+      "*.wn002.cfd",
+      "*.wn10.cfd",
+      "*.wnacg.com",
+      "*.wnacg.ru",
+      "*.wnacg01.link",
+      "*.wnacg02.link",
+      "*.wnimg.cfd",
+      "*.wnimg.ru",
+      "*.wnimg1.cfd",
+      "*.wnimg2.cfd",
+      "wn001.cfd",
+      "wn002.cfd",
+      "wn10.cfd",
+      "wnacg.com",
+      "wnacg.ru",
+      "wnacg01.link",
+      "wnacg02.link",
+      "wnimg.cfd",
+      "wnimg.ru",
+      "wnimg1.cfd",
+      "wnimg2.cfd"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+  ],
+  "integrity": {
+    "files": {
+      "wnacg.js": "sha256-oA+PbTmhUNUkD6pr4Xvl/5421cQ3dClZq78Uw9qxge8="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-wnacg.idjplugin"
+  }
+}

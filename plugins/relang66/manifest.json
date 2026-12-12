@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "com.idj.ext.relang66",
+  "name": "热浪短剧",
+  "version": "1.0.2",
+  "author": {
+    "name": ""
+  },
+  "description": "热浪短剧（relang66.com）：成人 AI 短剧站，游客身份即可用，无付费锁定集。\n\n分类：站方 7 个推荐模块（原创短剧精选 / 热门精选短剧 / 家庭伦理佳作 / 新剧抢先看 / 古装穿越精选 / 都市情感剧场 / 甜宠爱情精选）；搜索支持剧名与标签。\n\n取流：站内 /playlet/play 现取 HLS 直链（带时效 auth_key，每次点播现取），分片 AES-128 加密、播放器按清单 key 自行解密。",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "relang66.js",
+  "permissions": {
+    "http": [
+      "relang66.com",
+      "yydsys.qzz.io",
+      "huangguo-cover.duoapps.workers.dev",
+      "*.relang66.com",
+      "relang13.com",
+      "pic.vojggi.cn",
+      "*.vojggi.cn",
+      "imgpublic.ycomesc.live",
+      "*.ycomesc.live",
+      "pic.xustgq.cn",
+      "pic.sbhioa.cn",
+      "op.orwebn.cn",
+      "*.orwebn.cn",
+      "as.mkimfs.cn",
+      "*.mkimfs.cn"
+    ],
+    "media": [
+      "relang66.com",
+      "yydsys.qzz.io",
+      "huangguo-cover.duoapps.workers.dev",
+      "*.relang66.com",
+      "relang13.com",
+      "pic.vojggi.cn",
+      "*.vojggi.cn",
+      "imgpublic.ycomesc.live",
+      "*.ycomesc.live",
+      "pic.xustgq.cn",
+      "pic.sbhioa.cn",
+      "op.orwebn.cn",
+      "*.orwebn.cn",
+      "as.mkimfs.cn",
+      "*.mkimfs.cn"
+    ],
+    "cloudflare": false,
+    "storage": true,
+    "login": false
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "settings": [],
+  "integrity": {
+    "files": {
+      "relang66.js": "sha256-SSrQ8lUyjiExT+uIeceDm8lZdNDmoLCnfFzzhdo9yBQ="
+    }
+  }
+}

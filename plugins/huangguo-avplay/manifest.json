@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "com.idj.bundled.huangguo-avplay",
+  "name": "黄果短剧（AVPlay版）",
+  "version": "1.0.3",
+  "author": {
+    "name": "AVPlay逆向"
+  },
+  "description": "黄果 AI 短剧：AI短剧 / AI漫剧，首页 / 分类 / 搜索 / 详情 / 选集 / 播放。公开接口直连，无需登录。含成人内容，请确认已满 18 岁。封面为站方 AES 加密图，插件已附 coverTransform 由宿主解密显示（v1.0.3：图片 CDN 已迁至 gwvoos.com，已适配）。",
+  "type": "shortdrama",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "huangguo-avplay.js",
+  "permissions": {
+    "http": [
+      "huangguoai.com",
+      "*.huangguoai.com"
+    ],
+    "media": [
+      "*.qnlycc.cn",
+      "*.tjyyjk.cn",
+      "huangguoai.com",
+      "*.huangguoai.com"
+    ],
+    "cloudflare": false,
+    "storage": true,
+    "login": false
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "settings": [],
+  "integrity": {
+    "files": {
+      "huangguo-avplay.js": "sha256-7gbgKQ9WFkaGAPYyyRtme2V5kzzyiBfT5obZ7pJhNl0="
+    }
+  }
+}

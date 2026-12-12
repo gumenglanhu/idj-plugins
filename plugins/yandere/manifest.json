@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.yandere",
+  "name": "yande.re",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "成人插画图库，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "comic",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "yandere.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.yande.re",
+      "yande.re"
+    ],
+    "media": [
+      "*.yande.re",
+      "yande.re"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "pages"
+  ],
+  "integrity": {
+    "files": {
+      "yandere.js": "sha256-A7pQzmmwDWRl0G0fhtvVHk/IM8eFB3z3J6vurG9oXYY="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-yandere.idjplugin"
+  }
+}

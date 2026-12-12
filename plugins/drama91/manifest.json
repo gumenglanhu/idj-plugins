@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "com.iduanju.hp.drama91",
+  "name": "91短剧",
+  "version": "1.0.0",
+  "author": {
+    "name": "twobirdsfly (Hentai-Park)",
+    "contact": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  "description": "AI短剧、漫剧与视频，支持推荐、分类、搜索和分集播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "type": "shortdrama",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "drama91.js",
+  "permissions": {
+    "storage": true,
+    "cloudflare": true,
+    "http": [
+      "*.91crdjai.com",
+      "91crdjai.com"
+    ],
+    "media": [
+      "*.91crdjai.com",
+      "*.doudou520.online",
+      "*.drleao.cn",
+      "*.hhjd.mobi",
+      "*.qnlycc.cn",
+      "*.tjyyjk.cn",
+      "*.zhixunkeji.xyz",
+      "91crdjai.com",
+      "doudou520.online",
+      "drleao.cn",
+      "hhjd.mobi",
+      "qnlycc.cn",
+      "tjyyjk.cn",
+      "zhixunkeji.xyz"
+    ]
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "integrity": {
+    "files": {
+      "drama91.js": "sha256-prbNHmUA1YN7n6xI64dIUTyw4lIUHFb1L4cKO/7Coow="
+    }
+  },
+  "update": {
+    "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-drama91.idjplugin"
+  }
+}

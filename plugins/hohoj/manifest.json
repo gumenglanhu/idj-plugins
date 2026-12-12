@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "com.idj.bundled.hohoj",
   "name": "HoHo",
-  "version": "1.0.12",
+  "version": "1.0.14",
   "author": {
     "name": ""
   },
@@ -17,11 +17,15 @@
   "permissions": {
     "http": [
       "hohoj.tv",
-      "*.ggjav.com"
+      "*.ggjav.com",
+      "hohoj-cover.duoapps.workers.dev",
+      "*.duoapps.workers.dev"
     ],
     "media": [
       "hohoj.tv",
-      "*.ggjav.com"
+      "*.ggjav.com",
+      "hohoj-cover.duoapps.workers.dev",
+      "*.duoapps.workers.dev"
     ],
     "cloudflare": true,
     "storage": false,
@@ -37,7 +41,7 @@
   "settings": [],
   "integrity": {
     "files": {
-      "hohoj.js": "sha256-xL6GVsifO30uRia5+Yp8bwFKKZQNG8rOQ7jv5sJBU5U="
+      "hohoj.js": "sha256-MHCGObfn5U7CX6/GdRY/oX9WLRuNR39VMJnzBEdhLyA="
     }
   }
 }

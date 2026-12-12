@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "com.idj.xxxtik",
+  "name": "XXTik",
+  "version": "1.0.1",
+  "author": {
+    "name": "zaka",
+    "contact": "https://xxxtik.com"
+  },
+  "type": "video",
+  "adult": true,
+  "minAppVersion": "1.6.50",
+  "entry": "xxxtik.js",
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "permissions": {
+    "http": [
+      "xxxtik-api-iw98m.ondigitalocean.app"
+    ],
+    "media": [
+      "p5rn.com",
+      "*.p5rn.com",
+      "porncomx.com",
+      "*.porncomx.com",
+      "xcdn.tv",
+      "*.xcdn.tv",
+      "redgifs.com",
+      "*.redgifs.com",
+      "www.redgifs.com"
+    ]
+  },
+  "update": {
+    "url": "https://xxxtikidj.web.zaka.live/plugs/xxxtik.idjplugin"
+  },
+  "description": "xxxtik：最新上线、本周热门、33 个标签分类、关键词搜索、详情与三线路 HLS 播放。",
+  "settings": [],
+  "integrity": {
+    "files": {
+      "xxxtik.js": "sha256-lc7R9ss6IZOrwXsHW9cPD4ZbQHPDcInb89/XQc3tIB4="
+    }
+  }
+}

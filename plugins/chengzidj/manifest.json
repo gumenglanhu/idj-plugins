@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "com.idj.ext.chengzidj",
+  "name": "橙子短剧",
+  "version": "1.0.0",
+  "author": {
+    "name": ""
+  },
+  "description": "橙子短剧（czfxa.com → app.cztvapp.com）：站方 1000+ 部短剧，游客身份即可看，无付费锁定集。\n\n分类：最新更新 / 热门榜 / AI短剧 / AI漫剧 / AI魔改 / 都市 反转 复仇 穿越 甜宠 标签分类；搜索支持剧名与标签。\n\n取流：站内 playback 接口现取 HLS 直链（带时效 token，每次点播现取），分片直连不中转。封面直连可用。\n\n1.0.0：按 iDuanJu 宿主 contract 重写（原版按 TVBox 形状回包，宿主读不到导致主页空白）。",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "chengzidj.js",
+  "permissions": {
+    "http": [
+      "api.cztvapp.com",
+      "app.cztvapp.com",
+      "czfxa.com",
+      "aidrama-prod-media.b-cdn.net",
+      "mxpfx2.sovidexc.com",
+      "*.sovidexc.com",
+      "*.b-cdn.net"
+    ],
+    "media": [
+      "api.cztvapp.com",
+      "app.cztvapp.com",
+      "czfxa.com",
+      "aidrama-prod-media.b-cdn.net",
+      "mxpfx2.sovidexc.com",
+      "*.sovidexc.com",
+      "*.b-cdn.net"
+    ],
+    "cloudflare": false,
+    "storage": true,
+    "login": false
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "settings": [],
+  "integrity": {
+    "files": {
+      "chengzidj.js": "sha256-2dZcDK2+n6YimcVAsMZu5M9b86KP1iQ0F/0Y3vVKSEk="
+    }
+  }
+}

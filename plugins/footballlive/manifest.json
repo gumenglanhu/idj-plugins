@@ -1,7 +1,7 @@
 {
   "adult": false,
   "author": {
-    "name": "小多"
+    "name": ""
   },
   "capabilities": [
     "home",
@@ -84,5 +84,5 @@
     }
   ],
   "type": "video",
-  "version": "1.0.13"
+  "version": "1.0.14"
 }
