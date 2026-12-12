@@ -2,9 +2,9 @@
   "schema": 1,
   "id": "com.idj.bundled.91duanju",
   "name": "91短剧",
-  "version": "1.0.25",
+  "version": "1.0.30",
   "author": {
-    "name": "小多"
+    "name": ""
   },
   "description": "91短剧：详情 /{分类}/{数字ID}-{拼音slug}/，集数 详情URL+{集数}/；主站不通自动切官方镜像（222.nrmrpjvcz.cc 等）。",
   "type": "video",
@@ -19,15 +19,22 @@
       "91crdjai.com",
       "*.91crdjai.com",
       "pic.qnlycc.cn",
+      "pic.gwvoos.com",
+      "91cover.duoapps.workers.dev",
       "222.nrmrpjvcz.cc",
       "91crdj.co",
       "crdj.net",
       "aicrdj10.com",
       "91crdjai.pages.dev",
-      "91crdj.net"
+      "91crdj.net",
+      "yydsys.qzz.io",
+      "pic.jshdwz.cn",
+      "*.jshdwz.cn"
     ],
     "media": [
       "pic.qnlycc.cn",
+      "pic.gwvoos.com",
+      "91cover.duoapps.workers.dev",
       "*.91crdjai.com",
       "*.tjyyjk.cn",
       "222.nrmrpjvcz.cc",
@@ -35,7 +42,10 @@
       "crdj.net",
       "aicrdj10.com",
       "91crdjai.pages.dev",
-      "91crdj.net"
+      "91crdj.net",
+      "yydsys.qzz.io",
+      "pic.jshdwz.cn",
+      "*.jshdwz.cn"
     ],
     "cloudflare": true,
     "storage": true,
@@ -50,7 +60,7 @@
   ],
   "integrity": {
     "files": {
-      "91duanju.js": "sha256-l0BacGbPU5EuRUwlgk8YT4OWbhS2y9BVtz22QBpRRq0="
+      "91duanju.js": "sha256-Y3b9qikjK1aSJrfOWPMS3aaArA4liJlVrh61e2V2F1A="
     }
   }
 }

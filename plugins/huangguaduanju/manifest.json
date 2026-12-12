@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "com.idj.bundled.huangguaduanju",
   "name": "黄瓜短剧",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "author": {
     "name": ""
   },
@@ -42,7 +42,7 @@
   ],
   "integrity": {
     "files": {
-      "huangguaduanju.js": "sha256-YR6z9R9C/ObbaT3MxqI1GPxq17waLYU41UdqioqZ3bY="
+      "huangguaduanju.js": "sha256-r2oKfoOHYgKTJe1FLnv7MipPIm/ou3OpEv2LD/XYfX0="
     }
   }
 }

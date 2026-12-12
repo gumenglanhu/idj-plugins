@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "com.idj.ext.hqporner",
+  "name": "HQPorner",
+  "version": "1.0.4",
+  "author": {
+    "name": "Zaka"
+  },
+  "description": "HQPorner 欧美高清全站。最新、本周/本月热门、4K/1080p/60fps、亚洲、素人等分类；关键词搜索；取流解析内嵌播放器，多码率 MP4。",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "hqporner.js",
+  "permissions": {
+    "http": [
+      "hqporner.com",
+      "www.hqporner.com",
+      "mydaddy.cc",
+      "s1.bigcdn.cc"
+    ],
+    "media": [
+      "hqporner.com",
+      "*.hqporner.com",
+      "mydaddy.cc",
+      "*.mydaddy.cc",
+      "bigcdn.cc",
+      "*.bigcdn.cc",
+      "*.akamaized.net",
+      "*.cloudfront.net",
+      "*.fastly.net",
+      "*.b-cdn.net",
+      "*.bunnycdn.com",
+      "*.cdn77.org"
+    ],
+    "cloudflare": false,
+    "storage": true,
+    "login": false
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "settings": [],
+  "integrity": {
+    "files": {
+      "hqporner.js": "sha256-EZxe6BQRK13F23HOCyGbb9E6kP/MydmIh3RlOooS7cY="
+    }
+  }
+}

@@ -2,9 +2,9 @@
   "schema": 1,
   "id": "com.idj.bundled.51duanju",
   "name": "51短剧",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "author": {
-    "name": "小多"
+    "name": ""
   },
   "description": "51短剧：入口 51dj20.com 跳转线路 aa/ab/ac.dtfjefgfr.cc；详情 /video/{id}/，第2集起 /video/{id}/ep-{n}/。",
   "type": "video",
@@ -47,7 +47,7 @@
   ],
   "integrity": {
     "files": {
-      "51duanju.js": "sha256-/SO1MdgjOnCZW8Vq7I6eeGjWCcVmnVREVz03bIN4Ljg="
+      "51duanju.js": "sha256-J50xuvQ+cwKVvEyaCF/RnrdhRV3BsygWHHXVNIWL++Q="
     }
   }
 }
